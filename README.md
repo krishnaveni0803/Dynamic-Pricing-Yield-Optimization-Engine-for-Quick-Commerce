@@ -1,5 +1,8 @@
 # Dynamic_Pricing_Yield_Optimization_Engine_for_Quick-Commerce
 Data-driven dynamic pricing pipeline (Python, XGBoost, Plotly, Streamlit) optimizing quick-commerce prices with demand forecasting, price elasticity (PED), expiry markdown rules, and live Open-Meteo weather integration.
+
+
+# An End-to-End Summary about the Project
 Quick-commerce platforms operate under tight margins, perishable inventory, and rapid shifts in customer demand, making static pricing a costly compromise. This project builds an end-to-end, data-driven dynamic pricing engine tailored to a quick-commerce catalog in Hyderabad, moving systematically from raw data generation to demand forecasting, profit optimization, live weather integration, interactive executive reporting, and cloud deployment. Rather than treating pricing as a single script, the workflow is organized into modular stages so each analytical assumption, guardrail, and interface decision can be audited and presented clearly.
 
 The foundation of the system lies in data creation, cleaning, and demand modeling. In the opening stages, hourly product-level records are constructed and standardized across categories, base prices, unit costs, stock levels, remaining shelf life, peak-hour indicators, weather conditions, and local events, then aggregated so every product-hour observation has clean timestamps and valid bounds. On top of this prepared dataset, an XGBoost regression model with categorical feature handling learns hourly demand patterns and is evaluated chronologically using MAE, RMSE, and R² before being persisted for reuse.
